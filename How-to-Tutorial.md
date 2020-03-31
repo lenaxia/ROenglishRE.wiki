@@ -27,4 +27,5 @@ or whatever you named your `ItemInfo.lua`
 You also need to select these patches:
 ![Imgur](https://i.imgur.com/GN1RTVl.png)
 and change the extension (.lub > .lua):
+
 ![Imgur](https://i.imgur.com/UW708cg.png)
