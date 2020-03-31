@@ -1,4 +1,3 @@
-## Client Compatibility 
 | Client Date | Known Issue | Note |
 | --- | --- | --- |
 | 2015-05-13aRagexe | New AB skills placed in 2nd classes tab | |
