@@ -9,8 +9,7 @@ Note: This project should be considered as educational purposes only, any commer
 3. NEMO Patches
 4. Issues and Pull Requests
 5. Contribution
-   * Lua Text Coding
-   * Text Editor Settings
+6. Guides
 
 Note: This Wiki is currently WIP.
 ***
