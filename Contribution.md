@@ -19,6 +19,10 @@ Other things, like choice of font or style, are up to you.
 ## Lua Text Encoding
 In case you still want to participate and got everything setup.
 Basically I made me a list for the text colorization so I don't have to search for the color coding I need.
-I would like to ask you to pretty much follow this file's format: [Lua_Text_Coding.txt](https://github.com/llchrisll/ROenglishRE/blob/master/llchrisll's/lua_text_coding.txt)
+I would like to ask you to pretty much follow this file's format: [Lua_Text_Coding.txt](https://github.com/llchrisll/ROenglishRE/tree/master/llchrisll's/lua_text_coding.txt)
 
 If you have suggestions regarding the colorization, you can even do that, also join the Discord Server for faster responses.
+
+## Issues and Pull Requests
+If you encounter any kind of typo or mistranslation, be sure to use create an Issue.
+If you made a translation yourself you can create a Pull Request for it, but note that you don't have to make a Pull Request for a single error, but an Issue instead.
