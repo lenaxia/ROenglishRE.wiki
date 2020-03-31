@@ -4,11 +4,11 @@
 Note: This project should be considered as educational purposes only, any commercial or illegal use by people or group aren't author's responsibilities.
 
 ## Wiki Content
-1. How to - Tutorial
-2. Client Compatibility
-3. Multi-ItemInfo
-4. Issues and Pull Requests
-5. Contribution
+* How to - Tutorial
+* Client Compatibility
+* Multi-ItemInfo
+* Issues and Pull Requests
+* Contribution
 
 Note: This Wiki is currently WIP.
 ***
