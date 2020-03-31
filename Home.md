@@ -7,12 +7,11 @@ Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
 Unofficially continued by [**llchrisll**](https://github.com/llchrisll) @2019
 
 ## Wiki Content
-1. Translation Files
-2. Client Versions - Client Compatiblity
-3. Multi-ItemInfo
-4. NEMO Patches
-5. Issues and Pull Requests
-6. Contribution
+1. Client Versions - Client Compatiblity
+2. Multi-ItemInfo
+3. NEMO Patches
+4. Issues and Pull Requests
+5. Contribution
    * Lua Text Coding
    * Text Editor Settings
 
