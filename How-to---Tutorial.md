@@ -18,6 +18,13 @@ Here are two files to use and rename; `System/itemInfo_true_v5.lua` and `data/lu
 Delete or rename the `skilltreeview.lub` and rename the `skilltreeview 20180621.lub` to `skilltreeview.lub`.
 
 ## Nemo Patches
+In this section I will explain what NEMO patches you need to make this project work properly.
 ### Item Info Name
-
+Be sure to change this' patches value to this:
+![Imgur](https://i.imgur.com/87tQgJ5.png)
+or whatever you named your `ItemInfo.lua`
 ### System Folder - Lub Files
+You also need to select these patches:
+![Imgur](https://i.imgur.com/GN1RTVl.png)
+and change the extension (.lub > .lua):
+![Imgur](https://i.imgur.com/UW708cg.png)
