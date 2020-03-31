@@ -3,11 +3,8 @@
 
 Note: This project should be considered as educational purposes only, any commercial or illegal use by people or group aren't author's responsibilities.
 
-Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
-Unofficially continued by [**llchrisll**](https://github.com/llchrisll) @2019
-
 ## Wiki Content
-1. Client Versions - Client Compatiblity
+1. Client Compatibility
 2. Multi-ItemInfo
 3. NEMO Patches
 4. Issues and Pull Requests
@@ -16,3 +13,6 @@ Unofficially continued by [**llchrisll**](https://github.com/llchrisll) @2019
    * Text Editor Settings
 
 Note: This Wiki is currently WIP.
+***
+##### Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
+##### Unofficially continued by [**llchrisll**](https://github.com/llchrisll) @2019
