@@ -7,10 +7,8 @@ Note: This project should be considered as educational purposes only, any commer
 * How to - Tutorial
 * Client Compatibility
 * Multi-ItemInfo
-* Issues and Pull Requests
 * Contribution
 
-Note: This Wiki is currently WIP.
 ***
 ##### Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
 ##### Unofficially continued by [**llchrisll**](https://github.com/llchrisll) @2019
