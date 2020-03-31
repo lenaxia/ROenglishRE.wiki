@@ -1,4 +1,5 @@
 The best way in my opinion is to use a Multi-Item Info in addition to this translation project.
+Cause you then have your custom items seperated from the translated files, which might overwrite your items on every update.
 
 ## Multi-ItemInfo - Options
 1. [sader1992](https://rathena.org/board/topic/118340-client-resource-customize-your-iteminfo-with-import/)
