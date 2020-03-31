@@ -26,6 +26,28 @@ or whatever you named your `ItemInfo.lua`
 ### System Folder - Lub Files
 You also need to select these patches:
 ![Imgur](https://i.imgur.com/GN1RTVl.png)
-and change the extension (.lub > .lua):
+and change them like this - for RE Clients: (Sakray Clients)
+```
+System/CheckAttendance_EN.lub
+system\Achievement_list_EN.lub
+System/monster_size_effect_sak_new_EN.lub
+system\PetEvolutionCln_sak_EN.lub
+system\RecommendedQuestInfoList_Sakray_EN
+system\OngoingQuestInfoList_Sakray_EN
+System\PrivateAirplane_Sak_EN.lub
+System/tipbox_EN.lub
+System/Towninfo_EN.lub
+```
 
-![Imgur](https://i.imgur.com/UW708cg.png)
+and like this - for Non-RE Clients (Main Server):
+```
+System/CheckAttendance_EN.lub
+system\Achievement_list_EN.lub
+System/monster_size_effect_new_EN.lub
+system\PetEvolutionCln_true_EN.lub
+system\RecommendedQuestInfoList_True_EN
+system\OngoingQuestInfoList_True_EN
+System\PrivateAirplane_true_EN.lub
+System/tipbox_EN.lub
+System/Towninfo_EN.lub
+```
