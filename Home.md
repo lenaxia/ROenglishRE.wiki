@@ -4,12 +4,11 @@
 Note: This project should be considered as educational purposes only, any commercial or illegal use by people or group aren't author's responsibilities.
 
 ## Wiki Content
-1. Client Compatibility
-2. Multi-ItemInfo
-3. NEMO Patches
+1. Guide
+2. Client Compatibility
+3. Multi-ItemInfo
 4. Issues and Pull Requests
 5. Contribution
-6. Guides
 
 Note: This Wiki is currently WIP.
 ***
