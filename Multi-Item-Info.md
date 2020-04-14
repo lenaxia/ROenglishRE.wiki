@@ -8,5 +8,3 @@ Cause you then have your custom items seperated from the translated files, which
 
 What I personally use is NeoMind's option, as this project is mixed version of every RO (kRO,jRO and iRO mostly).
 I didn't test the other's yet, but they look awesome as well.
-
-Guide is coming as well how to use one.
