@@ -28,29 +28,17 @@ Be sure to change this' patches value to this:
 or whatever you named your `ItemInfo.lua`
 
 ## System Folder - Lub Files
-You also need to select these patches and change them according to the type of your Client:
+You also need to select these patches and change them accordingly:
 ![Imgur](https://i.imgur.com/GN1RTVl.png)
-* RE Clients: (Sakray Server)
 ```
-System/CheckAttendance_EN.lub
 system\Achievement_list_EN.lub
+System/CheckAttendance_EN.lub
 System/monster_size_effect_sak_new_EN.lub
-system\PetEvolutionCln_sak_EN.lub
-system\RecommendedQuestInfoList_Sakray_EN
-system\OngoingQuestInfoList_Sakray_EN
-System\PrivateAirplane_Sak_EN.lub
-System/tipbox_EN.lub
-System/Towninfo_EN.lub
-```
-* Non-RE Clients (Main Server):
-```
-System/CheckAttendance_EN.lub
-system\Achievement_list_EN.lub
-System/monster_size_effect_new_EN.lub
-system\PetEvolutionCln_true_EN.lub
+system\PetEvolutionCln_true_E.lub
 system\RecommendedQuestInfoList_True_EN
 system\OngoingQuestInfoList_True_EN
-System\PrivateAirplane_true_EN.lub
+System\PrivateAirplane_true_E.lub
 System/tipbox_EN.lub
 System/Towninfo_EN.lub
 ```
+Note: RecommendedQuestInfoList_True_EN contains the latest kRO content which are mostly not implemented yet by rAthena. So can stick to the RecommendedQuestInfoList_EN if you want as well.
