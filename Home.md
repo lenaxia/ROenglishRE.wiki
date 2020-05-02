@@ -9,6 +9,11 @@ Note: This project should be considered as educational purposes only, any commer
 * Multi-ItemInfo
 * Contribution
 
+## My Setup
+* 2018-06-20eRagexeRE Client
+* rAthena Emulator
+* Windows 10 Pro
+
 ***
 ##### Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
 ##### Unofficially continued by [**llchrisll**](https://github.com/llchrisll) @2019
