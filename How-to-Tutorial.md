@@ -9,11 +9,11 @@ Optional is that you download the repository, in a Zip format, but then you have
 
 # Usage with your Client Version
 As this project supports older and newer Client Versions, there are a few changes to be made depending on your client version:
-## Clients up to 2018-01-24bRagexeRE
+## Clients up to 2018-01-24
 You are good to go, no changes required.
-## 2018-01-24bRagexeRE
+## 2018-01-24
 You need to use the `System/itemInfo_true_v3.lua` and rename it to `itemInfo.lua` or anything else you want, see more at Nemo Patches below.
-## 2018-06-20eRagexeRE and newer
+## 2018-06-20
 Here are two files to use and rename:
 #### `System/itemInfo_true_v5.lua`
 * Either rename it or use it as it is.
@@ -37,8 +37,15 @@ System/monster_size_effect_sak_new_EN.lub
 system\PetEvolutionCln_true_E.lub
 system\RecommendedQuestInfoList_True_EN
 system\OngoingQuestInfoList_True_EN
-System\PrivateAirplane_true_E.lub
+System\PrivateAirplane_T_EN.lub
 System/tipbox_EN.lub
 System/Towninfo_EN.lub
 ```
 Note: RecommendedQuestInfoList_True_EN contains the latest kRO content which are mostly not implemented yet by rAthena. So can stick to the RecommendedQuestInfoList_EN if you want as well.
+
+## Client 2019-06-19
+Starting with around 20190619 Clients a new patch comes in use:
+![Imgur](https://i.imgur.com/wRdewNe.png)
+```
+system\mapInfo_true_EN.lub
+```
