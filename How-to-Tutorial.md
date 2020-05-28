@@ -11,10 +11,10 @@ Optional is that you download the repository, in a Zip format, but then you have
 As this project supports older and newer Client Versions, there are a few changes to be made depending on your client version:
 ## Clients up to 2018-01-24
 You are good to go, no changes required.
-## 2018-01-24
+## 2018-01-24 or newer
 #### `System/itemInfo_true_v3.lua`
 * Either rename it or use it as it is.
-## 2018-06-20
+## 2018-06-20 or newer
 Here are two files to use and rename:
 #### `System/itemInfo_true_v5.lua`
 * Either rename it or use it as it is.
