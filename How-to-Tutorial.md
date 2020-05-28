@@ -12,7 +12,8 @@ As this project supports older and newer Client Versions, there are a few change
 ## Clients up to 2018-01-24
 You are good to go, no changes required.
 ## 2018-01-24
-You need to use the `System/itemInfo_true_v3.lua` and rename it to `itemInfo.lua` or anything else you want, see more at Nemo Patches below.
+#### `System/itemInfo_true_v3.lua`
+* Either rename it or use it as it is.
 ## 2018-06-20
 Here are two files to use and rename:
 #### `System/itemInfo_true_v5.lua`
@@ -21,31 +22,21 @@ Here are two files to use and rename:
 * Delete or rename the `skilltreeview.lub` and rename the `skilltreeview 20180621.lub` to `skilltreeview.lub`.
 
 # Nemo Patches
-In this section I will explain what NEMO patches you need to make this project work properly.
-## Item Info Name
-Be sure to change this' patches value to this:
-![Imgur](https://i.imgur.com/87tQgJ5.png)
-or whatever you named your `ItemInfo.lua`
+Here I will explain what NEMO profiles you need to use to make this project work properly, but first the link to the profiles:
 
-## System Folder - Lub Files
-You also need to select these patches and change them accordingly:
-![Imgur](https://i.imgur.com/GN1RTVl.png)
-```
-system\Achievement_list_EN.lub
-System/CheckAttendance_EN.lub
-System/monster_size_effect_sak_new_EN.lub
-system\PetEvolutionCln_true_E.lub
-system\RecommendedQuestInfoList_True_EN
-system\OngoingQuestInfoList_True_EN
-System\PrivateAirplane_T_EN.lub
-System/tipbox_EN.lub
-System/Towninfo_EN.lub
-```
-Note: RecommendedQuestInfoList_True_EN contains the latest kRO content which are mostly not implemented yet by rAthena. So can stick to the RecommendedQuestInfoList_EN if you want as well.
+[NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/NEMO%20Profiles)
 
-## Client 2019-06-19
-Starting with around 20190619 Clients a new patch comes in use:
-![Imgur](https://i.imgur.com/wRdewNe.png)
-```
-system\mapInfo_true_EN.lub
-```
+Note - ItemInfo: I pre-defined the required itemInfo you need for the respective Client, but still can be changed if you want to like stated above.
+
+There you can see many profiles which you need with the *_inputs.db file:
+* Profiles like `20180620` are used for that client date respectively or anything near it.
+* Profiles like `2019-06` are used for 201906 and higher.
+* Profiles like `2019` are used for any client in 2019 until you reach a certain date, like the one above.
+
+Example - Client 2018-06-20 until the next profile:
+* 1.) "Select Recommended" before applying any profile for safety.
+* 2.) "Load Profile" and select `20180620_Translation.log` (The required .lub path changes pre-done and you only need to press "OK" to confirm it.
+* 3.) Now you can select your custom changes you want, like "Custom Windows Title" and so on as you want.
+* 4.) Apply your patches and test your client.
+
+Note2 - Quest List: RecommendedQuestInfoList_True_EN contains the latest kRO content which are mostly not implemented yet by rAthena. So can stick to the RecommendedQuestInfoList_EN if you want as well.
