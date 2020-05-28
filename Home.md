@@ -4,7 +4,7 @@
 Note: This project should be considered as educational purposes only, any commercial or illegal use by people or group aren't author's responsibilities.
 
 ## Wiki Content
-* How to - Tutorial
+* Project Guide (How to use this Project)
 * Client Compatibility
 * Multi-ItemInfo
 * Contribution
