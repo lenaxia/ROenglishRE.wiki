@@ -10,11 +10,12 @@ Note: This project should be considered as educational purposes only, any commer
 * Contribution
 
 ## My Setup
-* 2018-06-20eRagexeRE Client
+* Clients: 2018-06-20eRagexeRE, 2020-03-04aRagexeRE, 2020-04-01bRagexe
 * rAthena Emulator
 * Windows 10 Pro
 * kRO Official Client
-* jRO Official Client (only item files)
+* jRO Official Client (item files)
+* iRO Official Client (item files)
 
 ***
 ##### Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
