@@ -19,7 +19,7 @@ Other things, like choice of font or style, are up to you.
 ## Translation Layout
 In case you still want to participate and got everything setup.
 Basically I made me a list for the text colorization so I don't have to search for the color coding I need.
-I would like to ask you to pretty much follow this file's format: [Lua_Text_Coding.txt](https://github.com/llchrisll/ROenglishRE/tree/master/lua_text_coding.txt)
+I would like to ask you to pretty much follow this file's format: [Lua_Text_Coding.txt](https://github.com/llchrisll/ROenglishRE/tree/master/translation_layout.txt)
 
 If you have suggestions regarding the colorization, you can even do that, also join the Discord Server for faster responses.
 
