@@ -2,10 +2,26 @@ If you have trouble using this translation project, here is a tutorial how to do
 
 # Downloading
 I recommend you to use TortoiseGit to download this project:
-[TortoiseGit](https://tortoisegit.org/download/)
-[Git for Windows](https://git-scm.com/download/win)
+* [TortoiseGit](https://tortoisegit.org/download/)
+* [Git for Windows](https://git-scm.com/download/win)
 
-Optional is that you download the repository, in a Zip format, but then you have to download the whole project, not just the updated files.
+Optional is that you download the repository, in a Zip format, but then you have to download the whole project again when I make updates, not just the updated files.
+
+# Translation Folder
+The folder you are have to use is the [Ragnarok](https://github.com/llchrisll/ROenglishRE/tree/master/Ragnarok).
+Also there exists an [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Basic%20Texture%20Folder/texture) which replaces the one in the Ragnarok/data/ folder by reducing the amount of unneeded files.
+
+# Usage of the Ragnarok Folder
+* Move the System Folder in your root folder (where your exe is)
+### GRF Version
+* Pack the data folder in a grf and add your custom grf in DATA.ini as first entry via this line-up:  
+0=server.grf  
+1=rdata.grf  
+2=data.grf
+
+### Data Folder Version:
+* Move the data folder in the root folder
+* Be sure that your client is patched with "Read Data Folder First" (it's not recommended by default)
 
 # Usage with your Client Version
 As this project supports older and newer Client Versions, there are a few changes to be made depending on your client version:
