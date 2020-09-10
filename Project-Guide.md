@@ -9,7 +9,8 @@ Optional is that you download the repository, in a Zip format, but then you have
 
 # Translation Folder
 The folder you are have to use is the [Ragnarok](https://github.com/llchrisll/ROenglishRE/tree/master/Ragnarok).
-Optional You can also use the [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Basic%20Texture%20Folder/texture), which replaces the one in the Ragnarok/data/ folder by reducing the amount of unneeded files.
+But you also have to choose between the texture folder you want to use by adding it yourself.
+Either [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Basic%20Texture%20Folder/texture), which reduces the amount of unneeded files, or the [Detailed Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Detailed%20Texture%20Folder/texture), which has more files just to be safe. I currently only use the Basic Texture Folder and I don't have any issues so far.
 
 # Usage of the Ragnarok Folder
 * Move the System Folder in your root folder (where your exe is)
@@ -24,19 +25,19 @@ Optional You can also use the [Basic Texture Folder](https://github.com/llchrisl
 * Be sure that your client is patched with "Read Data Folder First" (it's not recommended by default)
 
 # Usage with your Client Version
-As this project supports older and newer Client Versions, there are a few changes to be made depending on your client version:
+As this project supports older and newer Client Versions, there are a few changes to be made depending on your client version.
+You also need to replace files in the data folder with the files from [Client Support](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/).
 ## Clients up to 2018-01-24
 You are good to go, no changes required.
 ## 2018-01-24 or newer
-#### `System/itemInfo_true_v3.lua`
-* Either rename it or use it as it is.
+* `System/itemInfo_true_20180124.lua`- Either rename it or use it as it is.
 ## 2018-06-20 or newer
-Here are two files to use and rename:
-#### `System/itemInfo_true_v5.lua`
-* Either rename it or use it as it is.
-#### `data/luafiles514/lua files/skillinfoz/skilltreeview 20180621.lub`
-* Delete or rename the `skilltreeview.lub` and rename the `skilltreeview 20180621.lub` to `skilltreeview.lub`.
-
+* `System/itemInfo_true_20180620.lua` - Either rename it or use it as it is.
+* Use the content of [Data Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/data%2020180620/)
+## 2020 Clients
+* Use the content of [Data Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/data%202020/)
+## 2020-08 or newer
+* Use the content of [Data Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/data%20202008/)
 # Nemo Patches
 Here I will explain what NEMO profiles you need to use to make this project work properly, but first the link to the profiles:
 
