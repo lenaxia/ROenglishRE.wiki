@@ -30,9 +30,9 @@ You also need to replace files in the data folder with the files from [Client Su
 ## Clients up to 2018-01-24
 You are good to go, no changes required.
 ## 2018-01-24 or newer
-* `System/itemInfo_true_20180124.lua`- Either rename it or use it as it is.
+* `System/itemInfo_true_V3.lua`- Either rename it or use it as it is.
 ## 2018-06-20 or newer
-* `System/itemInfo_true_20180620.lua` - Either rename it or use it as it is.
+* `System/itemInfo_true_V5.lua` - Either rename it or use it as it is.
 * Use the content of [Data Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/data%2020180620/)
 ## 2020 Clients
 * Use the content of [Data Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/data%202020/)
