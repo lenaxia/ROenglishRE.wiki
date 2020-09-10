@@ -1,5 +1,7 @@
 ### Welcome to the RO Renewal Translation Project!
 [ROenglishRE](https://rathena.org/board/topic/102689-ragnarok-english-translation-project/) is an unofficial english translation (Fan translation) project for Korea Ragnarok Online Renewal that focused on translating items, skills and textures, while it also includes items from other official servers like jRO.
+The priority of item translation goes like this:
+* kRO > jRO > cRO > twRO > iRO
 
 Note: This project should be considered as educational purposes only, any commercial or illegal use by people or group aren't author's responsibilities.
 
@@ -10,13 +12,14 @@ Note: This project should be considered as educational purposes only, any commer
 * Contribution
 
 ## My Setup
-* Clients: 2018-06-20eRagexeRE, 2020-03-04aRagexeRE, 2020-04-01bRagexe
+* Clients: 2018-06-20eRagexeRE, 2020-03-04aRagexeRE, 2020-04-01bRagexe, 2020-08-19aRagexeRE
 * rAthena Emulator
 * Windows 10 Pro
 * kRO Official Client
-* jRO Official Client (item files)
-* iRO Official Client (item files)
+* jRO Official Client (item & sprite files)
+* iRO Official Client (item & sprite files)
+* twRO Official Client (item & sprite files)
 
 ***
-##### Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
-##### Unofficially continued by [**llchrisll**](https://github.com/llchrisll) @2019
+#### Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
+#### Unofficially continued by [**llchrisll**](https://github.com/llchrisll) @2019
