@@ -10,7 +10,7 @@ Optional is that you download the repository, in a Zip format, but then you have
 # Translation Folder
 The folder you are have to use is the [Ragnarok](https://github.com/llchrisll/ROenglishRE/tree/master/Ragnarok).
 But you also have to choose between the texture folder you want to use by adding it yourself.
-Either [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Basic%20Texture%20Folder/texture), which reduces the amount of unneeded files, or the [Detailed Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Detailed%20Texture%20Folder/texture), which has more files just to be safe. I currently only use the Basic Texture Folder and I don't have any issues so far.
+Either [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Basic%20Texture%20Folder/texture), which reduces the amount of unneeded files, or the [Detailed Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Detailed%20Texture%20Folder/texture), which has more files just to be safe. I currently use the Basic Texture Folder and I don't have any issues so far.
 
 # Usage of the Ragnarok Folder
 * Move the System Folder in your root folder (where your exe is)
