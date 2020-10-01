@@ -22,7 +22,7 @@ Either [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/mast
 2=data.grf
 
 # Usage of the Pre-Renewal folder
-* Replace the content of the Renewal folder with the content of [Pre-Renewal]([Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Pre-Renewal).
+* Replace the content of the Renewal folder with the content of [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Pre-Renewal).
 
 ### Data Folder Version:
 * Move the data folder in the root folder
