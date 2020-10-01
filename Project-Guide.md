@@ -8,17 +8,21 @@ I recommend you to use TortoiseGit to download this project:
 Optional is that you download the repository, in a Zip format, but then you have to download the whole project again when I make updates, not just the updated files.
 
 # Translation Folder
-The folder you are have to use is the [Ragnarok](https://github.com/llchrisll/ROenglishRE/tree/master/Ragnarok).
+The main folder you are have to use is the [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal).
+
 But you also have to choose between the texture folder you want to use by adding it yourself.
 Either [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Basic%20Texture%20Folder/texture), which reduces the amount of unneeded files, or the [Detailed Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Detailed%20Texture%20Folder/texture), which has more files just to be safe. I currently use the Basic Texture Folder and I don't have any issues so far.
 
-# Usage of the Ragnarok Folder
+# Usage of the Renewal folder
 * Move the System Folder in your root folder (where your exe is)
 ### GRF Version
 * Pack the data folder in a grf and add your custom grf in DATA.ini as first entry via this line-up:  
 0=server.grf  
 1=rdata.grf  
 2=data.grf
+
+# Usage of the Pre-Renewal folder
+* Replace the content of the Renewal folder with the content of [Pre-Renewal]([Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Pre-Renewal).
 
 ### Data Folder Version:
 * Move the data folder in the root folder
@@ -41,7 +45,7 @@ You are good to go, no changes required.
 # Nemo Patches
 Here I will explain what NEMO profiles you need to use to make this project work properly, but first the link to the profiles:
 
-[NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/NEMO%20Profiles)
+[NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles)
 
 Note - ItemInfo: I pre-defined the required itemInfo you need for the respective Client, but still can be changed if you want to like stated above.
 
