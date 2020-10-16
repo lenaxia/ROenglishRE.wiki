@@ -37,11 +37,21 @@ You are good to go, no changes required.
 * `System/itemInfo_true_V3.lua`- Either rename it or use it as it is.
 ## 2018-06-20 or newer
 * `System/itemInfo_true_V5.lua` - Either rename it or use it as it is.
-* Use the content of [Data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/data%2020180620/)
+### Renewal:
+* Use the content of [Data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%20206020/)
+### Pre-Renewal:
+* Use the content of [Data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%20206020/)
+
 ## 2020 Clients
-* Use the content of [Data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/data%202020/)
+### Renewal:
+* Use the content of [Data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%202020)
+### Pre-Renewal:
+* Use the content of [Data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%202020)
 ## 2020-08 or newer
-* Use the content of [Data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/data%20202008/)
+### Renewal:
+* Use the content of [Data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%20202008/)
+### Pre-Renewal:
+* Use the content of [Data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%20202008/)
 # Nemo Patches
 Here I will explain what NEMO profiles you need to use to make this project work properly, but first the link to the profiles:
 
