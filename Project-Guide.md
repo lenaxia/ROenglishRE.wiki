@@ -37,8 +37,8 @@ You are good to go, no changes required.
 * `System/itemInfo_true_V3.lua`- Either rename it or use it as it is.
 ## 2018-06-20 or newer
 * `System/itemInfo_true_V5.lua` - Either rename it or use it as it is.
-* [Renewal data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%20180620/)
-* [Pre-Renewal data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%20180620/)
+* [Renewal data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%2020180620)
+* [Pre-Renewal data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%2020180620/)
 ## 2020 Clients
 * [Renewal data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%202020)
 * [Pre-Renewal data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%202020)
