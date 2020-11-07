@@ -58,7 +58,7 @@ There you can see many profiles which you need with the *_inputs.db file:
 * Profiles like `2019` are used for any client in 2019 until you reach a certain date, like the one above.
 
 Example - Client 2018-06-20 until the next profile:
-* 1.) "Select Recommended" before applying any profile for safety.
+* 1.) "Select Recommended" after applying any profile.
 * 2.) "Load Profile" and select `20180620_Translation.log` (The required .lub path changes pre-done and you only need to press "OK" to confirm it.
 * 3.) Now you can select your custom changes you want, like "Custom Windows Title" and so on as you want.
 * 4.) Apply your patches and test your client.
