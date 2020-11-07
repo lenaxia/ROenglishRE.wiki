@@ -45,7 +45,7 @@ You are good to go, no changes required.
 ## 2020-08 or newer
 * [Renewal data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%20202008/)
 * [Pre-Renewal data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%20202008/)
-# Nemo Patches
+# Nemo Profiles
 Here I will explain what NEMO profiles you need to use to make this project work properly, but first the link to the profiles:
 
 [NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles)
