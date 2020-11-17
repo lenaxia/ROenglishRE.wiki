@@ -7,6 +7,12 @@ I recommend you to use TortoiseGit to download this project:
 
 Optional is that you download the repository, in a Zip format, but then you have to download the whole project again when I make updates, not just the updated files.
 
+# Basic Client Setup
+1. kRO Full Client
+2. GRF or data folder with translation files  
+   (GRF > Requires an entry in DATA.ini file before kRO grfs)
+3. Hexed Client picked for the translation files
+
 # Translation Folder
 The main folder you are have to use is the [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal).
 
@@ -26,24 +32,20 @@ Either [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/mast
 1=rdata.grf  
 2=data.grf
 
-# Usage with your Client Version
+# Client Date
 As this project supports older and newer Client Versions, there are a few changes to be made depending on your client date.
-You also need to replace files in the data folder with the files from [Client Support](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/), which depends on Renewal or Pre-Renewal.
 | Client Date | Required ItemInfo | Renewal Data Folder | Pre-Renewal Data Folder |
 | --- | --- | --- | --- |
 | up to 2018-01-24 | `System/itemInfo.lua` |
-| 2018-01-24 or newer | `System/itemInfo_true_V3.lua` > Rename it or leave it |
-| 2018-06-20 or newer | `System/itemInfo_true_V5.lua` > Rename it or leave it | [data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%2020180620) | [data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%2020180620/) |
-| 2020 Clients | | [data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%202020) | [data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%202020) |
-| 2020-08 or newer | | [data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%20202008/) | [data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%20202008/) |
+| 2018-01-24 or newer | `System/itemInfo_true_V3.lua` |
+| 2018-06-20 or newer | `System/itemInfo_true_V5.lua` | [data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%2020180620) | [data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%2020180620/) |
+| 2020 Clients | `System/itemInfo_true_V5.lua` | [data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%202020) | [data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%202020) |
+| 2020-08 or newer | `System/itemInfo_true_V5.lua` | [data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%20202008/) | [data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%20202008/) |
 # Nemo Profiles
-Here I will explain what NEMO profiles you need to use to make this project work properly, but first the link to the profiles:
-
+Here I will explain what NEMO profiles you need to use to make this project work properly, but first the link to the profiles:   
 Note: I pre-defined the required itemInfo you need for the respective Client, but still can be changed if you want to like stated above.
-
-[NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles)
-
-There you can see many profiles which you need with the *_inputs.db file:
+### [NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles)
+There you can see many profiles which you need with the *_inputs.db file and here is a explanation how they work:
 | Profile | Usage for |
 | --- | --- |
 | 20180620 | respective client date or anything near it |
