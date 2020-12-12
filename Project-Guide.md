@@ -42,6 +42,9 @@ As this project supports older and newer Client Versions, there are a few change
 | 2020 Clients | `System/itemInfo_true_V5.lua` | [data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%202020) | [data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%202020) |
 | 2020-08 or newer | `System/itemInfo_true_V5.lua` | [data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%20202008/) | [data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%20202008/) |
 # Nemo Profiles
+
+Note: Requires [NEMO (by 4144)](https://gitlab.com/4144/Nemo/).
+
 Here I will explain what NEMO profiles you need to use to make this project work properly, but first the link to the profiles:   
 Note: I pre-defined the required itemInfo you need for the respective Client, but still can be changed if you want to like stated above.
 ### [NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles)
