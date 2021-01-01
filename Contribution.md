@@ -1,6 +1,7 @@
 You are free to help me with any kind of translation/work.
 Finding typos, mistranslations or even making me notice that there are missing items in the project itself.
 I welcome everything (less work for me).
+Be sure to post it in the Discord in the #feedback channel.
 
 ## Text Editor Settings
 Most files here, including itemInfo.lua, were edited by using [Notepad++](https://notepad-plus-plus.org/).
@@ -22,6 +23,3 @@ Basically I made me a list for the text colorization so I don't have to search f
 I would like to ask you to pretty much follow this file's format: [Translation Layout](https://github.com/llchrisll/ROenglishRE/tree/master/translation_layout.txt)
 
 If you have suggestions regarding the colorization, you can even do that, also join the Discord Server for faster responses.
-
-## Typos and Mistranslations
-If you encounter any kind of typo or mistranslation, be sure to post those in the Discord in #feedback channel.
