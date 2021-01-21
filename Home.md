@@ -5,7 +5,7 @@ This project also supports pre-renewal by overwriting the content of the Renewal
 The priority of item translation goes like this:
 * kRO > jRO > cRO > twRO > iRO
 
-Please visit the Wiki to instructions regarding the usage of this project and what you need to adjust to make it work.
+Please visit the Wiki for instructions regarding the usage of this project and what you need to adjust to make it work.
 
 Note: This project should be considered as educational purposes only, any commercial or illegal use by people or group aren't author's responsibilities.
 
@@ -16,7 +16,7 @@ Note: This project should be considered as educational purposes only, any commer
 * Contribution
 
 ## My Setup
-* Clients: 2018-06-20eRagexeRE, 2020-03-04aRagexeRE, 2020-04-01bRagexe, 2020-08-19aRagexeRE
+* Basic Clients: 2015-10-29aRagexe, 2018-06-20eRagexeRE, 2020-04-01bRagexe, 2020-09-02bRagexeRE
 * rAthena Emulator
 * Windows 10 Pro
 * kRO Official Client
@@ -25,5 +25,9 @@ Note: This project should be considered as educational purposes only, any commer
 * twRO Official Client (item & sprite files)
 
 ***
-#### Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
-#### Unofficially continued by [**llchrisll**](https://github.com/llchrisll) @2019
+### Credits
+* Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
+* Unofficially continued by [llchrisll](https://github.com/llchrisll) @2019
+
+### Copyright
+Every file used are owned by Gravity Corp. and are only translated into english.
