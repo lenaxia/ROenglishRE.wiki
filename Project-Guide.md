@@ -34,7 +34,8 @@ Example:<br />
 The System folder can't be placed in a GRF, so it goes also in the root folder.
 
 # Client Date
-As this project supports older and newer Client Versions, there are a few changes to be made depending on your client date.
+As this project supports older and newer Client Versions, there are a few changes to be made depending on your client date.<br />
+Just take the main folder from above and copy the contents of one the folders below, over it depending on which client you want to use.
 | Client Date | Client Support Folder |
 | --- | --- |
 | up to 2012-04-10 | [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2012-04-10/) |
