@@ -37,7 +37,7 @@ The System folder can't be placed in a GRF, so it goes also in the root folder.
 As this project supports older and newer Client Versions, there are a few changes to be made depending on your client date.
 | Client Date | Client Support Folder |
 | --- | --- |
-| up to 2012-04-18 | [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2012-04-18/) |
+| up to 2012-04-10 | [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2012-04-10/) |
 | up to 2018-01-24 | None required |
 | 2018-01-24 or newer |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2018-01-24)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2018-01-24) |
 | 2018-06-20 or newer |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2018-06-20)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2018-06-20) |
