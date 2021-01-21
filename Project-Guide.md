@@ -7,58 +7,61 @@ I recommend you to use TortoiseGit to download this project:
 
 Optional is that you download the repository, in a Zip format, but then you have to download the whole project again when I make updates, not just the updated files.
 
-# Basic Client Setup
-1. kRO Full Client
-2. GRF or data folder with translation files  
-   (GRF > Requires an entry in DATA.ini file before kRO grfs)
-3. Hexed Client picked for the translation files
-
 # Translation Folder
 The main folder you are have to use is the [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal).
 
-But you also have to choose between the texture folder you want to use by adding it yourself.
-Either [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Basic%20Texture%20Folder/texture), which reduces the amount of unneeded files, or the [Detailed Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Detailed%20Texture%20Folder/texture), which has more files just to be safe. I currently use the Basic Texture Folder and I don't have any issues so far.
+But you also have to choose between the texture folder you want to use by copying one yourself.
+Either [Basic Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Basic%20Texture%20Folder/texture), which has the amount of unneeded files reduced, or the [Detailed Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Detailed%20Texture%20Folder/texture), which has more files just to be safe. I currently use the Basic Texture Folder and I don't have any issues so far.
 
 ### Pre-Renewal
-* Replace the content of the Renewal folder with the content of [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Pre-Renewal).
+To make a Pre-Renewal client, you still need the [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal) folder and then overwrite it with the content of the [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Pre-Renewal) one.
 
-### Data Folder Version:
-* Move the data folder in the root folder
+## Data Folder Setup
+### Non-GRF Version
+* Move the data folder in your Ragnarok root folder (where you're .exe is located)
 * Be sure that your client is patched with "Read Data Folder First" (it's not recommended by default)
 
+Note: The client will read everything else missing from the GRF's listed in DATA.ini afterwards!
+
 ### GRF Version
-* Pack the data folder in a grf and add your custom grf in DATA.ini as first entry via this line-up:  
-0=server.grf  
-1=rdata.grf  
-2=data.grf
+* Pack the data folder in a grf and add your custom grf in DATA.ini as first entry.<br /> 
+Example:<br />
+0=server.grf<br />
+1=rdata.grf<br />
+2=data.grf<br />
+
+### System Folder
+The System folder can't be placed in a GRF, so it goes also in the root folder.
 
 # Client Date
 As this project supports older and newer Client Versions, there are a few changes to be made depending on your client date.
-| Client Date | Required ItemInfo | Renewal Data Folder | Pre-Renewal Data Folder |
-| --- | --- | --- | --- |
-| up to 2018-01-24 | `System/itemInfo.lua` |
-| 2018-01-24 or newer | `System/itemInfo_true_V3.lua` |
-| 2018-06-20 or newer | `System/itemInfo_true_V5.lua` | [data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%2020180620) | [data 20180620](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%2020180620/) |
-| 2020 Clients | `System/itemInfo_true_V5.lua` | [data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%202020) | [data 2020](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%202020) |
-| 2020-08 or newer | `System/itemInfo_true_V5.lua` | [data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/data%20202008/) | [data 202008](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/data%20202008/) |
+| Client Date | Client Support Folder |
+| --- | --- |
+| up to 2012-04-18 | [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2012-04-18/) |
+| up to 2018-01-24 | None required |
+| 2018-01-24 or newer |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2018-01-24)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2018-01-24) |
+| 2018-06-20 or newer |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2018-06-20)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2018-06-20) |
+| 2020 Clients |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2020)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2020) |
+| 2020-08-05 or newer |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2020-08-05)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2020-08-05) |
 # Nemo Profiles
-
 Note: Requires [NEMO (by 4144)](https://gitlab.com/4144/Nemo/).
 
-Here I will explain what NEMO profiles you need to use to make this project work properly, but first the link to the profiles:   
-Note: I pre-defined the required itemInfo you need for the respective Client, but still can be changed if you want to like stated above.
-### [NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles)
-There you can see many profiles which you need with the *_inputs.db file and here is a explanation how they work:
+The easiest way to use this project is by taking advantage of the NEMO Profile feature.
+I provided two types of profiles, Year-based and Year-Month based profiles, which works only with the `_inputs.db` files respectively.
+
+#### [NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles)
 | Profile | Usage for |
 | --- | --- |
-| 20180620 | respective client date or anything near it |
-| 2019-06 | 201906 and higher |
-| 2019 | any client in 2019 until you reach a certain date |
+| 2015 | Any client in 2015 until you reach a certain date |
+| 2019-06 | 2019-06 and higher |
+
+Each profile has the patches with the required values already pre-defined, like itemInfo.lub (itemInfo_EN.lub),
+so you only have to press "OK" to confirm the patches.
 
 Example - Client 2018-06-20 until the next profile:
-* 1.) "Load Profile" and select `20180620_Translation.log` (The required .lub path changes pre-done and you only need to press "OK" to confirm it.
+* 1.) "Load Profile" and select `2018_Translation.log` > Confirm patches
 * 2.) "Select Recommended" after applying any profile.
-* 3.) Now you can select your custom changes you want, like "Custom Windows Title" and so on as you want.
-* 4.) Apply your patches and test your client.
+* 3.) Now you can select your custom changes you want, like "Custom Windows Title" and so on.
+* 4.) "Apply Selected" and test your client.
 
 Note2 - Quest List: RecommendedQuestInfoList_True_EN contains the latest kRO content which are mostly not implemented yet by rAthena. So can stick to the RecommendedQuestInfoList_EN if you want as well.
