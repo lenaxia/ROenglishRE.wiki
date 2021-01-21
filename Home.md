@@ -23,11 +23,3 @@ Note: This project should be considered as educational purposes only, any commer
 * jRO Official Client (item & sprite files)
 * iRO Official Client (item & sprite files)
 * twRO Official Client (item & sprite files)
-
-***
-### Credits
-* Project created by [**zackdreaver**](https://github.com/zackdreaver) @2015
-* Unofficially continued by [llchrisll](https://github.com/llchrisll) @2019
-
-### Copyright
-Every file used are owned by Gravity Corp. and are only translated into english.
