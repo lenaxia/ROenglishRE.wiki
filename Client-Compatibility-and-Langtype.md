@@ -22,6 +22,7 @@ because at the time I tested it I looked for the Digital Space Robe and High ite
 | 2020-04-01
 | 2020-08-19 | 4th Classes, changed Hotkey, Emblem web service handling
 | 2020-09-02
+| 2021-01-07
 
 ## Supported Langtypes
 What does a langtype do anyway?
