@@ -66,4 +66,4 @@ Example - Client 2018-06-20 until the next profile:
 * 3.) Now you can select your custom changes you want, like "Custom Windows Title" and so on.
 * 4.) "Apply Selected" and test your client.
 
-Note2 - Quest List: RecommendedQuestInfoList_True_EN contains the latest kRO content which are mostly not implemented yet by rAthena. So can stick to the RecommendedQuestInfoList_EN if you want as well.
+Note2 - Quest List: RecommendedQuestInfoList_True_EN contains the latest kRO content which are mostly not implemented yet by rAthena. So you can stick to the RecommendedQuestInfoList_EN if you want as well.
