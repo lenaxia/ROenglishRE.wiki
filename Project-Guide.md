@@ -34,36 +34,42 @@ Example:<br />
 The System folder can't be placed in a GRF, so it goes also in the root folder.
 
 # Client Date
+With commit [Version Update](https://github.com/llchrisll/ROenglishRE/commit/0ecc52e0853ffb37c0d0d2f4edbc89c4c838bc16), the default version of this project is 2018-06-20!
+
 As this project supports older and newer Client Versions, there are a few changes to be made depending on your client date.<br />
 Just take the main folder from above and copy the contents of one the folders below, over it depending on which client you want to use.
 | Client Date | Client Support Folder |
 | --- | --- |
 | up to 2012-04-10 | [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2012-04-10/) |
-| up to 2018-01-24 | None required |
-| 2018-01-24 or newer |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2018-01-24)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2018-01-24) |
-| 2018-06-20 or newer |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2018-06-20)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2018-06-20) |
+| 2015 2018-06-20 |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2015)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2015) |
+| 2018-01-24 |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2018-01-24)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2018-01-24) |
 | 2020 Clients |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2020)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2020) |
 | 2020-08-05 or newer |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2020-08-05)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2020-08-05) |
 | 2020-09-02 or newer | * [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2020-09-02) |
-# Nemo Profiles
-Note: Requires [NEMO (by 4144)](https://gitlab.com/4144/Nemo/).
+# NEMO Profiles and WARP Sessions
+Requires [NEMO (by 4144)](https://gitlab.com/4144/Nemo/) and/or [WARP (by Neo-Mind)](https://github.com/Neo-Mind/WARP)
 
-The easiest way to use this project is by taking advantage of the NEMO Profile feature.
-I provided two types of profiles, Year-based and Year-Month based profiles, which works only with the `_inputs.db` files respectively.
+The easiest way to use this project is by taking advantage of the NEMO Profile/WARP Session feature.
 
-#### [NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles)
-| Profile | Usage for |
+#### [NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles) and [WARP Sessions](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/WARP%20Sessions)
+| Profile/Session | Usage for |
 | --- | --- |
 | 2015 | Any client in 2015 until you reach a certain date |
 | 2019-06 | 2019-06 and higher |
 
-Each profile has the patches with the required values already pre-defined, like itemInfo.lub (itemInfo_EN.lub),
+Each profile/session has the patches with the required values already pre-defined, like itemInfo.lub (itemInfo_EN.lub),
 so you only have to press "OK" to confirm the patches.
 
-Example - Client 2018-06-20 until the next profile:
+NEMO Example - Client 2018-06-20 until the next profile:
 * 1.) "Load Profile" and select `2018_Translation.log` > Confirm patches
 * 2.) "Select Recommended" after applying any profile.
 * 3.) Now you can select your custom changes you want, like "Custom Windows Title" and so on.
 * 4.) "Apply Selected" and test your client.
 
-Note2 - Quest List: RecommendedQuestInfoList_True_EN contains the latest kRO content which are mostly not implemented yet by rAthena. So you can stick to the RecommendedQuestInfoList_EN if you want as well.
+WARP Example - Client 2018-06-20 until next profile
+* 1.) "Load Session file" and select `2018_Translation.yml` > Confirm patches
+* 2.) "Select Recommended" after applying any session.
+* 3.) Now you can select your custom changes you want, like "Custom Windows Title" and so on.
+* 4.) "Apply Patches" and test your client.
+
+Note - Quest List: RecommendedQuestInfoList_True_EN contains the latest kRO content which are mostly not implemented yet by rAthena. So you can stick to the RecommendedQuestInfoList_EN if you want as well.
