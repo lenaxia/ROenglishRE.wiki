@@ -27,8 +27,8 @@ Note: The client will read everything else missing from the GRF's listed in DATA
 * Pack the data folder in a grf and add your custom grf in DATA.ini as first entry.<br /> 
 Example:<br />
 0=server.grf<br />
-1=rdata.grf<br />
-2=data.grf<br />
+1=data.grf<br />
+2=rdata.grf<br />
 
 ### System Folder
 The System folder can't be placed in a GRF, so it goes also in the root folder.
