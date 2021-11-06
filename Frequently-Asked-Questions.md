@@ -79,7 +79,7 @@ note: All files from project have been tested and don't caused any crash.
 
 **Q**: Which emulator I should use with this project?
 
-**A1**: rAthena only. 
+**A1**: I'm using rAthena only, but it also might work Hercules. 
 
 #
 
@@ -91,4 +91,4 @@ note: All files from project have been tested and don't caused any crash.
 
 **Q**: I found many grammatical errors in your translation.
 
-**A1**: Glad to hear, feel free to submit Pull request or just report it on issue page.
+**A1**: Glad to hear, feel free to submit Pull request or just report it on the discord.
