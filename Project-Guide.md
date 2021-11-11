@@ -85,7 +85,7 @@ For Clients older than 2020-08:
 For 2020-08 and newer Clients:
 * You need to replace some files, see above at [Client Date](https://github.com/llchrisll/ROenglishRE/wiki/Project-Guide#client-date).
 
-### Client Setup:
+### Client Files
 If you have the patch "Always load Korea ExternalSettings lua file" available, you can use the [service_korea](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal/data/luafiles514/lua%20files/service_korea) folder.
 If not, you need, depending on the langtype you set in your s/clientinfo.xml, the respective folder for it work, see [Langtype](https://github.com/llchrisll/ROenglishRE/wiki/Client-Compatibility-and-Langtype#supported-langtypes) for more info.
 
