@@ -112,6 +112,6 @@ EmblemDataUrl = {
 4. Test it.
 
 ### For Clients 2020-08 and newer
-1. Open up the `service_*/ExternalSettings_*.lub` and got to the line with `AssistAddr = "0.0.0.0:3000"`
+1. Open up the `service_*/ExternalSettings_*.lub` and go to the line with `AssistAddr = "0.0.0.0:3000"`
 2. Now change the IP+Port with your server IP and the Port (8888) from the web service, should look like this: `AssistAddr = "127.0.0.1:8888"` (Note: I tested it on my local PC)
 3. Save and test it.
