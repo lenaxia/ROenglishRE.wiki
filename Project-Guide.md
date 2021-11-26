@@ -86,9 +86,7 @@ For 2020-08 and newer Clients:
 * You need to replace some files, see above at [Client Date](https://github.com/llchrisll/ROenglishRE/wiki/Project-Guide#client-date).
 
 ## Client Setup
-If you have the patch "Always load Korea ExternalSettings lua file" available, you can use the [service_korea](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal/data/luafiles514/lua%20files/service_korea) folder.
-If not, you need, depending on the langtype you set in your s/clientinfo.xml, the respective folder for it work, see [Langtype](https://github.com/llchrisll/ROenglishRE/wiki/Client-Compatibility-and-Langtype#supported-langtypes) for more info.
-
+If you need more info about these **service_*** folders, see [Langtype](https://github.com/llchrisll/ROenglishRE/wiki/Client-Compatibility-and-Langtype#supported-langtypes) for more info.
 ### For Clients older than 2020-08
 1. Open up the `service_*/ExternalSettings_*.lub` and go to lines starting with `Url = { TwitterUrl = "http://0.0.0.0:3000" }`
 2. Now change the IP+Port with your server IP and the Port (8888) from the web service, should look like this: `Url = { TwitterUrl = "http://127.0.0.1:8888" }` (Note: I tested it on my local PC)
