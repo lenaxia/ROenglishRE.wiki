@@ -1,6 +1,10 @@
-If you have question that's not listed here, feel free to post it on issue page, otherwise go to [rAthena forum](https://rathena.org/board/forum/19-client-side-support/) for support.
+If you have question that's not listed here, feel free to post it on the Discord (Link at main site), otherwise go to [rAthena Forum](https://rathena.org/board/forum/19-client-side-support/) for support.
 
 #
+
+**Q**: I recieve an **Error** window with gibberish in it.
+
+**A1**: That might be related to the Official Anti-Cheat Program used in your client. For that you need to use the **fixed** CDClient.dll from NEMO (Nemo/Input/CDClient.dll) and overwrite the one in your folder, which prevents the loading of such program.
 
 **Q**: My client exe's still using Korean text/gibberish text?
 
