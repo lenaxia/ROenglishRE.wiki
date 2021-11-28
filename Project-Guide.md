@@ -80,7 +80,7 @@ The year 2020 had a major change regarding Emblems and Hotkeys. You need a extra
 I use vstumpf's PR [rAthena](https://github.com/rathena/rathena/pull/5731) (SQL) for this, but there is also secretdataz [Athena Web Service](https://github.com/secretdataz/athena-web-service) (PHP) and I will not explain how this is setup, but the client side of it.
 
 For Clients older than 2020-08:
-* You need the default [service_*](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal/data/luafiles514/lua%20files) folders from this project.
+* You need the default [service_korea](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal/data/luafiles514/lua%20files) folder from this project.
 
 For 2020-08 and newer Clients:
 * You need to replace some files, see above at [Client Date](https://github.com/llchrisll/ROenglishRE/wiki/Project-Guide#client-date).
