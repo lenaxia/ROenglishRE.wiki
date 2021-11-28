@@ -4,7 +4,7 @@ If you have question that's not listed here, feel free to post it on the Discord
 
 **Q**: I recieve an **Error** window with gibberish in it.
 
-**A1**: That might be related to the Official Anti-Cheat Program used in your client. For that you need to use the **fixed** CDClient.dll from NEMO (Nemo/Input/CDClient.dll) and overwrite the one in your folder, which prevents the loading of such program.
+**A1**: That might be related to the Official Anti-Cheat Program used in your client. For that you need to use the **fixed** CDClient.dll from [Nemo](https://gitlab.com/4144/Nemo/-/blob/master/Input/CDClient.dll) or from [WARP](https://github.com/Neo-Mind/WARP/blob/rock_win32/Inputs/CDClient.dll) and overwrite the one in your folder, which prevents the loading of such program.
 
 #
 
