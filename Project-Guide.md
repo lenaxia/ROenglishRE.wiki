@@ -51,7 +51,7 @@ Requires [NEMO (by 4144)](https://gitlab.com/4144/Nemo/) and/or [WARP (by Neo-Mi
 
 The easiest way to use this project is by taking advantage of the NEMO Profile/WARP Session feature.
 
-#### [NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/NEMO%20Profiles) and [WARP Sessions](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/WARP%20Sessions)
+#### [NEMO Profiles](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/NEMO%20Profiles) and [WARP Sessions](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/WARP%20Sessions)
 | Profile/Session | Usage for |
 | --- | --- |
 | 2015 | Any client in 2015 until you reach a certain date |
