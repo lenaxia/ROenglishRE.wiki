@@ -46,7 +46,7 @@ Just take the main folder from above and copy the contents of one the folders be
 | 2020 Clients |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2020)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2020) |
 | 2020-08-05 or newer |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2020-08-05)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2020-08-05) |
 | 2020-09-02 or newer | * [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2020-09-02) |
-| 2021-11-17 or newer | [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2021-11-17) |
+| 2021-11-17 or newer | * [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2021-11-17) |
 # NEMO Profiles and WARP Sessions
 Requires [NEMO (by 4144)](https://gitlab.com/4144/Nemo/) and/or [WARP (by Neo-Mind)](https://github.com/Neo-Mind/WARP)
 
