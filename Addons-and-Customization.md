@@ -36,7 +36,7 @@ Here is what you need to do for this to work for WARP:
             title : Enable Custom Lua Support
             recommend : no
             author : llchrisll , Neo-Mind
-            desc : Enables the use of <a href="https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Custom%20Lua%20Support">llchrisll's Custom Lua Support</a> via seperated files for custom stuff
+            desc : Enables the use of <a href="https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Custom%20Lua%20Support">llchrisll's Custom Lua Support</a> via seperated files for Custom Items/NPCs, etc. Please check his wiki for more details.
 ```
 2. Copy & Paste the `Custom Lua Files/WARP/Scripts/Patches/CustomLuaSupport.qjs` and add it in your `WARP/Scripts/Patches/` folder
 3. Copy & Paste the `Custom Lua Files/Client/data` and `Custom Lua Files/Client/System` folders in your own folder and insert the custom entries/values from the current files into the new ones in `data/luafiles514/lua files/cls` folder, the same way as you did before.<br /> The Custom Quest Files (`System/OngoingQuests_CLS.lub` and `System/RecommendedQuests_CLS.lub`can't be placed in the GRF again, so they need be put in `System` folder again.
