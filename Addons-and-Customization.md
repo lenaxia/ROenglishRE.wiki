@@ -61,5 +61,16 @@ Here is what you need to do for this to work for WARP:
 * HatEffectInfo
 * LapineBoxes
 
-## Navigation Legacy
-WIP
+## [Navigation Legacy](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Navigation%20Legacy)
+As of commit 4b8cc693b6491bc9edea70b7622364ba0750acf0 I moved the previous Navigation files into `Addons/Navigation Legacy`.
+Because this commit removes them of the Renewal folder and introduces an modified `navi_f_krpri.lub` and `navi_f_krsak.lub` in combination of an extra file: `System/Navi_Data_EN.lub`
+This file contains the korean text and the translated counterpart for it.
+
+The result of the whole process is that I can skip then tiring process of syncing the ID's kRO uses for their navigation, which mostly changes with each update they do regarding it and only focus on translating the words.
+But that also means that the client also reads the kRO files instead, which might not match the emulator content.
+
+For this reason I moved the previous navigation files into `Addons/Navigation Legacy` folder.
+Just place those files in the `data/luafiles514/lua files/navigation/` folder again and you have the previous setup. But still use the new Navi_Data_EN.lub as well.
+
+### Custom Navigation Support
+I also added support for Custom Navigation Files via the `Custom Lua Support`, except the `navi_picknpc` file, which errors in WARP when I tried adding it and I'm not sure why.
