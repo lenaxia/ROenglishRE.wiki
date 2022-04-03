@@ -17,10 +17,11 @@ As soon as it works again, I will delete the upper text.
 **Important Note:**
 Be aware that mose of these files are only tested for lua errors and functionality regarding the original files.
 In case you encounter errors, please use the discord for reporting it and PM me with your custom stuff so I can test them efficiently since I'm too lazy to search for stuff like that.
-**_Before using any of these files be sure to make a backup of your original clients. You have been warned!_**
+<br/><br/>**_Before using any of these files be sure to make a backup of your original clients. You have been warned!_**
 
 Installation:
 Currently I only can provide support via WARP, maybe in the future I will be able to add it for NEMO as well.
+Also the patch implemented by _Neo_ currently errors, which I can't fix obviously. So until that is done please use the "custom" patch below.
 
 Here is what you need to do for this to work for WARP:
 1. Open Patches/Special.yml in the WARP folder:
