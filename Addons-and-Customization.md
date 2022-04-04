@@ -62,7 +62,7 @@ Here is what you need to do for this to work for WARP:
 * LapineBoxes
 
 ## [Navigation Legacy](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Navigation%20Legacy)
-As of commit 4b8cc693b6491bc9edea70b7622364ba0750acf0 I moved the previous Navigation files into `Addons/Navigation Legacy`.
+As of commit [Navigation Update](https://github.com/llchrisll/ROenglishRE/commit/4b8cc693b6491bc9edea70b7622364ba0750acf0) I moved the previous Navigation files into `Addons/Navigation Legacy`.
 Because this commit removes them of the Renewal folder and introduces an modified `navi_f_krpri.lub` and `navi_f_krsak.lub` in combination of an extra file: `System/Navi_Data_EN.lub`
 This file contains the korean text and the translated counterpart for it.
 
