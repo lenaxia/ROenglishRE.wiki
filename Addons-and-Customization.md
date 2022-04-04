@@ -9,7 +9,7 @@ In case you don't know what I mean with `Enchantment Prefixes`:
 - jRO on the other hand, added Prefixes for them to show like `<Fighting Spirit7>` for ID 4822 in the Equipment Name, just like Cards.
 
 ## [Custom Lua Support](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Custom%20Lua%20Support)
-As of the date of writting, this "feature" doesn't work anymore and needs fixing from WARP's side.
+As of the date of writing, this "feature" doesn't work anymore and needs fixing from WARP's side.
 Not sure why it happens, but he updated the patch and function for it, which broke it somehow.
 
 As soon as it works again, I will delete the upper text.
@@ -62,7 +62,7 @@ Here is what you need to do for this to work for WARP:
 * LapineBoxes
 
 ## [Navigation Legacy](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Navigation%20Legacy)
-As of commit [Navigation Update](https://github.com/llchrisll/ROenglishRE/commit/4b8cc693b6491bc9edea70b7622364ba0750acf0) I moved the previous Navigation files into `Addons/Navigation Legacy`.
+As of commit [3rd April 20222](https://github.com/llchrisll/ROenglishRE/commit/4b8cc693b6491bc9edea70b7622364ba0750acf0) I moved the previous Navigation files into `Addons/Navigation Legacy`.
 Because this commit removes them of the Renewal folder and introduces an modified `navi_f_krpri.lub` and `navi_f_krsak.lub` in combination of an extra file: `System/Navi_Data_EN.lub`
 This file contains the korean text and the translated counterpart for it.
 
