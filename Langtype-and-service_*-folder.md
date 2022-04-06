@@ -19,6 +19,10 @@ Here you can find a list of avaiable langtypes, used are the values.
 * _kr = Read by Ragexe.exe Clients
 * _kr_sak = Read by RagexeRE.exe Clients
 
+What else does the langtype define?
+ 1. Font the client uses
+ 2. Login packets, most are supported by rAthena.
+
 Note: A detailed list of the langtypes and other important values in s/clientinfo.xml, can be found [here](https://github.com/rathena/rathena/wiki/Clientinfo.xml)
 
 ## service_* folder
@@ -31,7 +35,3 @@ Based on the langtype set from above, it reads a certain folder, but you can als
 In case that patch doesn't work or is not available, you need to rename the **service_korea** folder,
 depending on the langtype, for it work, see above.
 As for the file names, just replace the **_kr** and **_kr_sak** with the respective values from **file name ending**.
-
-What else does the langtype define?
- 1. Font the client uses
- 2. Login packets, most are supported by rAthena.
