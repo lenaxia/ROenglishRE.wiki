@@ -37,7 +37,7 @@ As this project supports older and newer Client Versions, there are a few change
 Just take the main folder from above and copy the contents of one the folders below, over it depending on which client you want to use.
 | Client Date | Client Support Folder |
 | --- | --- |
-| up to 2012-04-10 | [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2012-04-10/) |
+| up to 2012-04-10 |* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2012-04-10/) |
 | 2015 |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2015)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2015)<br />* [Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Texture%20Folder/2015) |
 | 2017 |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2017)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2017)<br />* [Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Texture%20Folder/2017) |
 | 2018-01-24 |* [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Renewal/2018-01-24)<br />* [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Pre-Renewal/2018-01-24)<br />* [Texture Folder](https://github.com/llchrisll/ROenglishRE/tree/master/Client%20Support/Texture%20Folder/2018-01-24) |
