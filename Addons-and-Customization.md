@@ -52,4 +52,5 @@ For this reason I moved the previous navigation files into `Addons/Navigation Le
 Just place those files in the `data/luafiles514/lua files/navigation/` folder again and you have the previous setup. But still use the new Navi_Data_EN.lub as well.
 
 ### Custom Navigation Support
-I also added support for Custom Navigation Files via the `Custom Lua Support`, except the `navi_picknpc` file, which errors in WARP when I tried adding it and I'm not sure why.
+I also tried to add support for Custom Navigation Files via the `Custom Lua Support`, but it prints errors when I tried adding it.
+According to _Neo_ and 4144, it requires a new type of code as it's different as the other lua files.
