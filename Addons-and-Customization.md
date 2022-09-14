@@ -9,11 +9,11 @@ In case you don't know what I mean with `Enchantment Prefixes`:
 - jRO on the other hand, added Prefixes for them to show like `<Fighting Spirit7>` for ID 4822 in the Equipment Name, just like Cards.
 
 ## [Custom Lua Support](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Custom%20Lua%20Support)
-Update: 15th September 2022
-As of the current writing, we are on it to fix it, there will be new patches, split by category, like Headgears.
+### Update - 15th September 2022
+As of the current time, we (_Neo_ and 4144) are on it to fix it for WARP and NEMO, there will be new patches, split by category, like Headgears.
 That way you can enable the patch you really need and ignore everything else.
 
-As soon as it works again, I will delete the upper text.
+As soon as it's confirmed working, I will delete the upper text.
 
 **Important Note:**
 Be aware that mose of these files are only tested for lua errors and functionality regarding the original files.
