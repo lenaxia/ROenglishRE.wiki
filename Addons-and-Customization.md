@@ -13,7 +13,10 @@ In case you don't know what I mean with `Enchantment Prefixes`:
 As of the current time, we (_Neo_ and 4144) are on it to fix it for WARP and NEMO, there will be new patches, split by category, like Headgears.
 That way you can enable the patch you really need and ignore everything else.
 
-As soon as it's confirmed working, I will delete the upper text.
+The only patches causing complete issues are the Navigation and World Map:
+See below at [Custom Navigation Support](https://github.com/llchrisll/ROenglishRE/wiki/Addons-and-Customization#custom-navigation-support), which maybe also affects the World Map patch.
+
+As soon as it's confirmed working, I will delete the upper text and update this further, like images and stuff.
 
 **Important Note:**
 Be aware that mose of these files are only tested for lua errors and functionality regarding the original files.
