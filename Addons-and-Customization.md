@@ -9,14 +9,82 @@ In case you don't know what I mean with `Enchantment Prefixes`:
 - jRO on the other hand, added Prefixes for them to show like `<Fighting Spirit7>` for ID 4822 in the Equipment Name, just like Cards.
 
 ## [Custom Lua Support](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Custom%20Lua%20Support)
-### Update - 15th September 2022
-As of the current time, we (_Neo_ and 4144) are on it to fix it for WARP and NEMO, there will be new patches, split by category, like Headgears.
-That way you can enable the patch you really need and ignore everything else.
+### Update - 30th September 2022
+#### WARP
+_Neo_ was able to make the patch work, but he decided to keep it one patch, but changed the config to make use of an .yml file.
+That way everybody can decide what they want to load by un/commenting the lines in that.
 
-The only patches causing complete issues are the Navigation and World Map:
-See below at [Custom Navigation Support](https://github.com/llchrisll/ROenglishRE/wiki/Addons-and-Customization#custom-navigation-support), which maybe also affects the World Map patch.
+![image](https://user-images.githubusercontent.com/5730576/193293868-d7aa82f9-8c98-4591-9734-25a418115829.png)You'll see a input, where that file is located and recieve the opportunity to open it in your text editor:
 
-As soon as it's confirmed working, I will delete the upper text and update this further, like images and stuff.
+![image](https://user-images.githubusercontent.com/5730576/193293939-e1fcb799-acd5-41f8-a7a1-7d38a3870d44.png)
+![image](https://user-images.githubusercontent.com/5730576/193295193-272ccc66-e9dd-4d0f-a935-5e5fc31a1cb7.png)
+
+### Explanation:
+The Swap part is to replace the original kRO functions with my customized version located in the cls folder.
+As they contain some heavy edits, which also makes overwritting the original functions unneeded.
+```## Put all the lua file names to be replaced in this group
+Swap:
+    DataInfo\accName_F: cls\accname_f
+    DataInfo\jobName_F: cls\jobname_f
+    DataInfo\QuestInfo_f: cls\questinfo_f
+    DataInfo\AddRandomOption_F: cls\addrandomoption_f
+    DataInfo\ShadowTable_F: cls\shadowtable_f
+    DataInfo\SpriteRobeName_F: cls\spriterobename_f
+    transparentItem\transparentItem_f: cls\transparentitem_f
+    DataInfo\WeaponTable_F: cls\weapontable_f
+    SignBoardList_F: cls\signboardlist_f
+
+## Put all the lua file names to be loaded after the original in this group
+LoadAfter:
+    # hat effect overrides
+    HatEffectInfo\HatEffectInfo: cls\hateffectinfo
+    
+    # headgear overrides
+    DataInfo\accName: cls\accname
+    DataInfo\AccessoryId: cls\accessoryid
+    DataInfo\TB_Layer_Priority: cls\tb_layer_priority
+    
+    # lapine overrides
+    datainfo\LapineDdukDDakBox: cls\lapineddukddakbox
+    datainfo\LapineUpgradeBox: cls\lapineupgradebox
+    
+    # NPC & Mob overrides
+    DataInfo\jobName: cls\jobname
+    DataInfo\NPCIdentity: cls\npcidentity
+    DataInfo\PetInfo: cls\petinfo
+    DataInfo\ShadowTable: cls\shadowtable
+    
+    # Navigation overrides (Sak & pri suffixes for the keys are automatically added in code)
+    Navigation\Navi_Map_kr: cls\navi_map
+    Navigation\Navi_Npc_kr: cls\navi_npc
+    Navigation\Navi_Mob_kr: cls\navi_mob
+    Navigation\Navi_Link_kr: cls\navi_link
+    Navigation\Navi_LinkDistance_kr: cls\navi_linkdistance
+    Navigation\Navi_NpcDistance_kr: cls\navi_npcdistance
+    Navigation\navi_picknpc_kr: cls\navi_picknpc
+    Navigation\Navi_Scroll_kr: cls\navi_scroll
+    
+    # Random option overrides
+    DataInfo\EnumVAR: cls\enumvar
+    DataInfo\AddRandomOptionNameTable: cls\randomoption
+    
+    # Robe overrides
+    DataInfo\SpriteRobeId: cls\spriterobeid
+    DataInfo\SpriteRobeName: cls\spriterobename
+    transparentItem\transparentItem: cls\transparentitem
+    
+    # World view overrides
+    worldviewdata\worldviewdata_Language: cls\worldviewdata_language
+    worldviewdata\worldviewdata_list: cls\worldviewdata_list
+    worldviewdata\worldviewdata_table: cls\worldviewdata_table
+
+    # Other Table overrides 
+    SignBoardList: cls\signboardlist
+    DataInfo\TitleTable: cls\titletable
+    DataInfo\WeaponTable: cls\weapontable```
+#### NEMO
+4144 still has to code a different logic to make the Custom Navigation and World Map Support work, but everything else works so far.
+![image](https://user-images.githubusercontent.com/5730576/193293689-df622232-2b88-4ff5-87b7-db655b90678b.png)
 
 **Important Note:**
 Be aware that mose of these files are only tested for lua errors and functionality regarding the original files.
