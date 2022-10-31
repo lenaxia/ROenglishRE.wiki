@@ -8,7 +8,7 @@ I recommend you to use TortoiseGit to download this project:
 Optional is that you download the repository, in a Zip format, but then you have to download the whole project again when I make updates, not just the updated files.
 
 # Translation Folder
-The main folder you are have to use is the [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal).
+The main folder you have to use is the [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal).
 
 ### Pre-Renewal
 To make a Pre-Renewal client, you still need the [Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal) folder and then overwrite it with the content of the [Pre-Renewal](https://github.com/llchrisll/ROenglishRE/tree/master/Pre-Renewal) one.
