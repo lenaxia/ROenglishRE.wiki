@@ -1,37 +1,33 @@
 # Webservice
 The year 2020 had a major change regarding Emblems and Hotkeys. You need a extra Web Service, where all those informations are saved to and loaded from.
 
-For 2020-08 and newer Clients:
-* You need the default [service_korea](https://github.com/llchrisll/ROenglishRE/tree/master/Renewal/data/luafiles514/lua%20files) folder from this project.
-
-For Clients older than 2020-08:
-* You need to replace some files, see [Client Date](https://github.com/llchrisll/ROenglishRE/wiki/Project-Guide#client-date).
-
 ## Client Setup
-If you need more info about these **service_*** folders, see [Langtype and service_* folders](https://github.com/llchrisll/ROenglishRE/wiki/Langtype-and-service_*-folder) for more info.
-### For Clients older than 2020-08
-1. Open up the `service_*/ExternalSettings_*.lub` and go to lines starting with `Url = { TwitterUrl = "http://0.0.0.0:3000" }`
-2. Now change the IP+Port with your server IP and the Port (8888) from the web service, should look like this: `Url = { TwitterUrl = "http://127.0.0.1:8888" }` (Note: I tested it on my local PC)
-3. Now repeat the same for every IP:Port below, which should result in this:
+If you need more info about these **service_*** folders, see [Langtype and service_* folders](https://github.com/llchrisll/ROenglishRE/wiki/Langtype-and-service_*-folder).
+
+1. Open up the `service_*/ExternalSettings_*.lub` and go to the following lines:
 ```
+AssistAddr = "0.0.0.0:3000"
+-----------------------------------------
+-- Old client compatibility [Secret]
+-- (Just change the "AssistAddr" to your IP)
+-----------------------------------------
+Url = { TwitterUrl = 'http://'..AssistAddr }
 AccountLinkedUserDataUrl = {
-	Save = "http://127.0.0.1:8888/userconfig/save",
-	Load = "http://127.0.0.1:8888/userconfig/load"
+	Save = 'http://'..AssistAddr..'/userconfig/save',
+	Load = 'http://'..AssistAddr..'/userconfig/load'
 }
 TwitterDataUrl = {
-	Auth = "http://127.0.0.1:8888/twitter/user-auth",
-	Upload = "http://127.0.0.1:8888/twitter/upload"
+	Auth = 'http://'..AssistAddr..'/twitter/user-auth',
+	Upload = 'http://'..AssistAddr..'/twitter/upload'
 }
 EmblemDataUrl = {
-	Upload = "http://127.0.0.1:8888/emblem/upload",
-	Download = "http://127.0.0.1:8888/emblem/download"
+	Upload = 'http://'..AssistAddr..'/emblem/upload',
+	Download = 'http://'..AssistAddr..'/emblem/download'
 }
 ```
-4. Save and close it.
-5. Next is to apply the patch `Fix HTTP Emblems in clients` when diffing your client.
+2. Now edit the IP+Port in `AssistAddr` to your server IP and Port (8888) from the web service.
+3. Save and close it.
 4. Test it.
 
-### For Clients 2020-08 and newer
-1. Open up the `service_*/ExternalSettings_*.lub` and go to the line with `AssistAddr = "0.0.0.0:3000"`
-2. Now change the IP+Port with your server IP and the Port (8888) from the web service, should look like this: `AssistAddr = "127.0.0.1:8888"` (Note: I tested it on my local PC)
-3. Save and test it.
+### Note
+For **Clients older than 2020-08** you also need to apply the patch `Fix HTTP Emblems in clients` when diffing your client.
